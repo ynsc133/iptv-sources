@@ -59,6 +59,10 @@ B4U Bhojpuri (1080p),https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
 B4U Bhojpuri Plus (576p),https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 B4U Kadak (576p),https://cdn.pishow.tv/ott/live/227/master.m3u8
 B4U Movies (576p),https://cdn.pishow.tv/ott/live/419/master.m3u8
+beIN Movies 1 Premiere (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+beIN Movies 2 Action (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+beIN Movies 3 Drama (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+beIN Movies 4 Family (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 BET Cinema,https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 BET Comedy Movies,https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
 BET Visionaries,https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
@@ -999,12 +1003,15 @@ Canal 15 Teleor (720p),https://ares.disfrutaenlared.com:1936/activatv/activatv/p
 Canal 21 Huancayo (720p),https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8
 Canal 21 Tachira (360p),https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
 Canal 25 Ayacucho (720p),https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
+Canal 25 TV Barbastro (1080p),https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
 Canal 30 Cintalapa (720p) [Not 24/7],https://rpn3.bozztv.com/ssh101/ssh101/canal30mx/playlist.m3u8
 Canal 30 Loncomilla (720p),https://v1.tustreaming.cl/canal30loncomilla/index.m3u8
 Canal 32 STO (720p) [Not 24/7],https://s.emisoras.tv:8081/stocanal32hn/playlist.m3u8
 Canal 33 Madrid (720p),https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
+Canal 45 Andujar (576p),https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
 Canal 51,https://live.cn51hn.com/live/cn51.m3u8
 Canal 55 Telemorisco TV (1080p),https://canal.mediaserver.com.co/live/telemorisco.m3u8
+Canal 56 Castellon (576p) [Not 24/7],https://videos.canal56.com/directe/stream/index.m3u8
 Canal 56 Quiero TV (720p),http://45.5.118.152:8000/play/a08z/index.m3u8
 Canal 70 (1080p),https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 Canal 99 Miramar,https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
@@ -1043,6 +1050,7 @@ Canal TV3 (720p) [Not 24/7],https://streaming.telenetdigital.net.co:8086/canal3t
 Canal UOL (1080p),https://video24.mais.uol.com.br/live/6146.m3u8
 Canal Visof (720p),https://stream.oursnetworktv.com/latin/Visof/playlist.m3u8
 Canal Zoom,https://tvlocales-live.freecaster.com/live/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5.isml/master.m3u8
+CanalCosta Huelva (1080p),https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 Canalda 26 HD [Not 24/7],https://canalda.rgradio.net:3084/live/canaldalive.m3u8
 Canale 2 Altamura (576p) [Not 24/7],https://59d7d6f47d7fc.streamlock.net/canale2/canale2/playlist.m3u8
 Canale 7 (480p),http://wms.shared.streamshow.it/canale7/canale7/playlist.m3u8
@@ -2066,7 +2074,7 @@ NTV (Russia) +7 (576p),https://cdn.ntv.ru/ntv7/playlist.m3u8
 NTV (Russia) HD (1080p),http://flussonic.linkintel.ru/ntv/index.m3u8
 NTV Vitrina (720p),https://cdn.ntv.ru/vitrina/index.m3u8
 Nuestra Imagen TV (720p),https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8
-Nuestra Tele Internacional (1080p),http://45.173.231.22:8000/play/a0cr/index.m3u8
+Nuestra Tele Internacional (1080p),https://stream1.bitred.cl/nuestra-tele/index.m3u8
 Nueva Vision 14 (1080p) [Not 24/7],https://live20.bozztv.com/akamaissh101/ssh101/nuevavisionhd/playlist.m3u8
 Nueve TV (720p),https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
 Nuka TV (720p) [Not 24/7],https://cloudvideo.servers10.com:8081/8118/index.m3u8
@@ -2402,6 +2410,7 @@ Saab TV (576p),https://ap02.iqplay.tv:8082/iqb8002/s03btv/playlist.m3u8
 SABCO Vision (720p),https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
 Sabz TV (576p),https://ncdn.telewebion.ir/sabz/live/playlist.m3u8
 Sakuranbo TV (1080i),https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
+Sal Television Cadiz,https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 Salajeanul INFO (720p),https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 Samara 24 (1080p),https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
 Sampit TV (720p) [Not 24/7],https://sampit-tv.siar.us/live/sampit-tv.m3u8
@@ -2531,6 +2540,7 @@ Szolnok TV (1080p),https://cloudfront44.lexanetwork.com:1344/relay01/livestream0
 T9 (288p),https://streaming.softwarecreation.it/tnove/tnove/playlist.m3u8
 T18 (1080p),https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
 Tabarestan TV (576p),https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8
+Tac12 Camp de Tarragona (1080p),https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 Taino Live TV (1080p) [Not 24/7],https://tainolivetv.com/hls/taino2026.m3u8
 Taiwan Indigenous TV (720p),https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 TAM TV,https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
@@ -2553,6 +2563,7 @@ TDM-Macau Satellite (720p),https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 TDT Multimedia (720p),https://video01.brascast.com/juan6318/juan6318/playlist.m3u8
 TDtv (720p),https://cloudvideo.servers10.com:8081/8230/index.m3u8
 Tebeo TV (576i),https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
+TEF Eivissa i Formentera,https://tef.servertv.online:3268/live/teflive.m3u8
 Tehran TV (1080p),https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
 Telavision (720p),https://stream.oursnetworktv.com/latin/telaVision/playlist.m3u8
 TELE 4 Ojocaliente (720p),https://stream.oursnetworktv.com/latin/encoder53/playlist.m3u8
@@ -2621,7 +2632,7 @@ Telemetro TV [Not 24/7],https://streamunoapp.com:3366/live/telemetrolive.m3u8
 Telemicro HD (720p),https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8
 Telemino (1080p),https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
 Telemundo Al Dia (720p),https://d3f4oii5n0oeqi.cloudfront.net/11701/88814573/hls/master.m3u8?ads.xumo_channelId=88814573
-Telemundo Internacional (1080p),http://45.173.231.22:8000/play/a01h/index.m3u8
+Telemundo Internacional (1080p),http://138.121.15.230:9002/TELEMUNDO/index.m3u8
 Telemundo Internacional Central America (1080p),http://190.60.46.156:8089/TELEMUNDO/index.m3u8
 Telenord 8 (1080p) [Not 24/7],https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8
 Telenord 10 (720p) [Not 24/7],https://fox.hostlagarto.com:8081/telenord10/playlist.m3u8
@@ -2644,6 +2655,7 @@ Teleuniverso (720p) [Not 24/7],https://hls.tvabierta.net/hls/029.m3u8
 Televallo (576p),https://5cbd3bc28341f.streamlock.net:444/televallo/live/playlist.m3u8
 Televen (1080p),http://38.134.250.110:8000/play/a02i/index.m3u8
 Telever (1080p) [Not 24/7],https://soportedvb.click:3413/live/televerlive.m3u8
+Television Aranda de Duero (720p),https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 Television Caribbean (1080p),https://live.kingdom-tv.com:3545/stream/play.m3u8
 Television de San Vicente (1080p),https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8
 Television Espoir 47 (720p),https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8
@@ -2692,6 +2704,7 @@ Top Channel (720p),https://fr.crystalweb.net:1936/topchannel/topchannel/playlist
 Top TV (240p) [Not 24/7],https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
 Tora Canal 69,https://tv.wracanal10.com:3012/live/latoratvlive.m3u8
 Torococo TV (720p) [Not 24/7],https://us.streaminghd.cl/torococotelevision/video.m3u8
+Torrevision Alhaurin de la Torre,https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 Trans7 HD (720p),https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 Trans TV HD (720p),https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 TransMedia (720p),https://edge.enhdtv.com/8064/index.m3u8
@@ -5136,6 +5149,7 @@ Mazhavil Manorama (576p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd0
 MBC 4 (1080p),https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 MBC Drama (South Korea) (480p),http://mytv.dothome.co.kr/ch/catv/26.php
 MBC Persia (1080p),https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+MBC+ Variety (1080p),http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 MC TV (720p),https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
 Media Today News HD (1080p),https://live.skystream.in/live/mediatday/index.m3u8
 MegaTV Yacuiba (720p),https://edge.enhdtv.com/8220/index.m3u8
@@ -6021,6 +6035,7 @@ Padre Pio TV (1080p),https://600f07e114306.streamlock.net/PadrePioTV/livestream/
 Panjab TV (576p),https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8
 Paraiso TV (720p),https://stream.eleden.com/livewtpm/ngrp:livewtpm_all/playlist.m3u8
 Parole di Vita (1080p),https://stream.paroledivita.org/paroledivita.m3u8
+Pax TV,http://213.163.13.122:1559/udp/239.1.10.10:2000
 Payame Aramesh TV (720p),https://hls.keshishhamid.live/hls/stream.m3u8
 Payvand TV (Iran) (720p) [Not 24/7],https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
 Peace TV Bangla (1080p),https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
@@ -6304,6 +6319,7 @@ Avar TV (1080p),https://avr.host247.net/live/AvarTv/playlist.m3u8
 Aviva TV (288p) [Not 24/7],https://video.misistemareseller.com/atvhonduras/atvhonduras/playlist.m3u8
 Az Mundo (1080p),http://15.204.142.109:22880/DIRECTV-ARGENTINA-AZMUNDO/INTERNACIONAL/video.m3u8
 Baan Baan TV 73,https://vdo.plathong.net/live8794/live8794/playlist.m3u8
+Baby,https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=904543
 Balaton TV (432p),https://stream.iptvservice.eu/hls/balatontv.m3u8
 Banjar TV (720p) [Not 24/7],https://banjartv.siar.us/banjartv/live/playlist.m3u8
 Banten TV (720p) [Not 24/7],https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
@@ -6332,6 +6348,7 @@ BBC Red Button 21 (720p),https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bb
 BBC Red Button 22 (720p),https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_022/iptv_hd_abr_v1.mpd
 BBC Red Button 23 (720p),https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_023/iptv_hd_abr_v1.mpd
 BBC Red Button 24 (720p),https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_024/iptv_hd_abr_v1.mpd
+beIN Sports 9 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
 Bella Abanquina TV (720p),https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8
 Best TV (720p) [Not 24/7],http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
 BestClasicosTV (720p) [Not 24/7],https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
@@ -6422,11 +6439,8 @@ Canal 21 TV (1080p),https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 Canal 22 (1080p),https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 Canal 22 Nacional (720p),https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 Canal 25 Jundiai (404p) [Not 24/7],https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
-Canal 25 TV Barbastro (1080p),https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
 Canal 44 (720p) [Not 24/7],https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
-Canal 45 Andujar (576p),https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
 Canal 50 Morteros,https://online.coopmorteros.coop/canal50/vivo.m3u8
-Canal 56 Castellon (576p) [Not 24/7],https://videos.canal56.com/directe/stream/index.m3u8
 Canal 79 La Costa (240p),https://streamconex.com:19360/lacosta/lacosta.m3u8
 Canal 79 Mar del Plata,https://streamconex.com:19360/mardelplata/mardelplata.m3u8
 Canal 79 Puan (240p),https://streamconex.com:19360/puan/puan.m3u8
@@ -6440,7 +6454,6 @@ Canal Latino 54 (360p),https://videostream.chileservidores.com:8081/latina/index
 Canal Once (1080p),https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 Canal Survision Alerce (720p),https://s1.tvdatta.com:3384/live/canal20tvlive.m3u8
 Canal+ Domo (576i),http://92.114.85.87:8019/play/a008/index.m3u8
-CanalCosta Huelva (1080p),https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 Canale 8 (480p),http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8
 Cancionero TV (360p),http://89.140.229.5/hls1/cancionero.m3u8
 Car City Adventures (720p),https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883095
@@ -6595,6 +6608,7 @@ Matribhumi TV (720p),http://live.playmax.live/matribhumi/index.m3u8
 Max One,http://92.247.25.42:11175/
 MBC (1080p),https://cdn8.fntvchannel.com/v1/master/02eeb1726c343dc9c30c32e93dee82013e157021/FNTV-CHANNEL_CDN77/index.m3u8
 MBC Net (480p),http://mytv.dothome.co.kr/ch/catv/28.php
+MBC+ Power (1080p),http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
 MDL (720p),http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 MDTV (1080p),https://wahyu1ptv.pages.dev/MDTV-HD.m3u8
 Mediavision TV (576i),https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8
@@ -6895,7 +6909,6 @@ Sachsen Fernsehen Dresden (1080p) [Not 24/7],https://dresden.iptv-playoutcenter.
 Sachsen Fernsehen Leipzig (1080p),https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
 Sahand TV (1080p),https://ncdn.telewebion.ir/sahand/live/playlist.m3u8
 Sai TV (576p),https://cdn.pishow.tv/ott/live/1235/master.m3u8
-Sal Television Cadiz,https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 Salamat TV (576p),https://ncdn.telewebion.ir/salamat/live/playlist.m3u8
 Salto 4 (720p),https://salto-streams.nl/hls/sotv2.m3u8
 Salto ADE (720p),https://live.salto.nl/hls/at5.m3u8
@@ -7075,7 +7088,6 @@ T24 (576p),http://178.134.1.158:8081/t24/index.m3u8
 T-Vinet (480p),https://unlimited1-us.dps.live/inet2/inet2.smil/playlist.m3u8
 TA3,http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-ta3/live_fullhd?offsetSeconds=0
 Taaza TV (720p),https://live.we2live.in/taazatv/live/playlist.m3u8
-Tac12 Camp de Tarragona (1080p),https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 TAG TV (1080p) [Not 24/7],http://cdn11.live247stream.com/tag/tv/playlist.m3u8
 tagesschau24 (720p),https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 Takbeer TV (720p),https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
@@ -7104,7 +7116,6 @@ TDN Medios (720p) [Not 24/7],https://castv10.plugstreaming.com:19360/tdntv/tdntv
 Te Reo (1080p),https://i.mjh.nz/.r/te-reo.m3u8
 TechStorm (720p),https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-4330-9f41-382fcf94bba2)/index.m3u8
 TED (1080p),https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
-TEF Eivissa i Formentera,https://tef.servertv.online:3268/live/teflive.m3u8
 Tegar TV Lampung (480p),http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8
 Tehzeeb TV (720p),https://cdn.pishow.tv/ott/live/239/master.m3u8
 Tekyemadahi,https://ncdn.telewebion.ir/tekyemadahi/live/playlist.m3u8
@@ -7161,7 +7172,6 @@ TeleTicino (720p),https://vstream-cdn.ch/hls/teleticino.m3u8
 Teletricolore (480p) [Not 24/7],https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
 TeleTusciaSabina 2000 (576p) [Not 24/7],http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
 TeleVenezia (576p),https://59d8c0cee6f3d.streamlock.net/televenezia/televenezia/playlist.m3u8
-Television Aranda de Duero (720p),https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 Television Comayagua Canal 40 (720p) [Not 24/7],https://mediacp.us:8081/8034/index.m3u8
 Televize Seznam (1080p),http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8
 Televizija 5 (576p),https://balkanmedia.dynu.net/hls/tv5web.m3u8
@@ -7224,7 +7234,6 @@ Ton TV (720p) [Not 24/7],https://live.artidijitalmedya.com/artidijital_tontv/ton
 Tonus (576p),http://194.143.148.28:8080/Mir24/index.m3u8
 TOP Barca (1080p),https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 Toronto 360 TV (720p) [Not 24/7],http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
-Torrevision Alhaurin de la Torre,https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 Total TV Haryana (1080p),https://d2lk5u59tns74c.cloudfront.net/out/v1/4836fb71b5764f70ab1f3815e0295dfd/index.m3u8
 Toute l'Histoire (720p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
 Town TV,https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
@@ -7615,6 +7624,7 @@ BabyTV Turkiye,https://saran-live.ercdn.net/babytv/index.m3u8
 Balapan (576p),https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv
 Balapan HD (1080p),https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 Balapan International (1080p),https://live-3.otcnet.ru/Balapan/index.m3u8
+Baraem (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
 BeJoy.kids (1080p),https://stream.paroledivita.org/bejoy.m3u8
 Benin TV Junior (720p),https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 Biznet Kids (1080p),http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
@@ -7725,6 +7735,7 @@ Mult i muzyka (576p),http://31.148.48.15/Multimuzika/index.m3u8
 Multilandia (576p),https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
 My Kidz (720p),https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd
 Nick Jr. (Croatia) (576p),http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
+Nick Jr. Arabia (1080p),http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 Nick Jr. Club (Germany) (720p),https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
 Nick Jr. Club (United States) BR (720p),https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
 Nick Jr. Club (United States) LatAm (720p),https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
@@ -7752,6 +7763,7 @@ Nickelodeon Toons LatAm (720p),https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
 Nicktoons (Czech Republic),http://88.212.15.50/live/test_nicktoons/playlist.m3u8
 Nicktoons (United States) CA,https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 Nicktoons Adria (528p),http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8
+Nicktoons Arabia (1080i),http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
 Ninja Kidz TV (1080p),https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
 NRK Super (1080i),https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8
 O Reino Infantil,https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
@@ -7799,6 +7811,7 @@ Pooya TV (1080p),https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
 Pooya TV Plus (576p),https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8
 Pop Up (1080p),https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8
 Radost Moya (576p),http://31.148.48.15/Radost_moya/index.m3u8
+Rai Yoyo (720p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
 Reino Infantil,https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
 RU.TV Kids (720p),https://rutvkids.ru/live/efir/index.m3u8
 Rugrats,https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
@@ -7907,6 +7920,9 @@ Bar Rescue CA,https://jmp2.uk/plu-655f2ee6c0fc88000877d26c.m3u8
 Baywatch,https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8
 BBC Drama (1080p),https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 BBC Drama US (1080p),https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
+beIN Drama 1 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+beIN Series 1 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+beIN Series 2 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
 BET,https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8
 BET DK,https://jmp2.uk/plu-61c1939b8929e40007ff6382.m3u8
 BET NO,https://jmp2.uk/plu-61dd5bf8db0b8e00080804ff.m3u8
@@ -8309,13 +8325,20 @@ Azteca Deportes Network (720p),http://38.194.226.190:8000/play/a02r/index.m3u8
 Bahrain Sports 1 (720p) [Not 24/7],https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 Bahrain Sports 2 (720p) [Not 24/7],https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 Band Sports (1080p),https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
-beIN Sports 1 France (720p),http://92.118.39.47:8081/bein1fr/index.m3u8
-beIN Sports 1 Turk (1080p),https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
+beIN Sports 1 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+beIN Sports 1 France (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+beIN Sports 2 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+beIN Sports 3 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+beIN Sports 4 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+beIN Sports 5 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+beIN Sports 6 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+beIN Sports 7 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+beIN Sports 8 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
 beIN Sports (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
-beIN Sports English 1 (576p),http://27.124.71.27/beIN_Sports_1/index.m3u8
-beIN Sports English 2 (576p),http://27.124.71.27/beIN_Sports_2/index.m3u8
-beIN Sports English 3 (576p),http://27.124.71.27/beIN_Sports_3/index.m3u8
-beIN Sports USA (576p),https://tvsen6.aynaott.com/beinsports/index.m3u8
+beIN Sports English 1 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+beIN Sports News (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+beIN Sports Xtra 1 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+beIN Sports Xtra 2 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 beIN SPORTS XTRA (1080p),https://bein-xtra-bein.amagi.tv/playlist.m3u8
 beIN SPORTS XTRA en Espanol (1080p),https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 BEK Sports West (720p),https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
@@ -8363,8 +8386,8 @@ DD Sports (1080p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8
 DD Sports HD (1080p),https://cdn.pishow.tv/ott/live/1161/master.m3u8
 DeporTV (1080p),http://158.172.155.130:8000/play/a09y/index.m3u8
 Diema Sport (1080p),https://cdn.bulgariatv.workers.dev/diemasport.m3u8
+Digi Sport 1 HD (1080p),http://92.83.151.161:8808/play/a041/index.m3u8
 Digi Sport 2 (1080i),http://92.83.151.161:8808/play/a046/index.m3u8
-Digi Sport 3 (576i),https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm
 Digi Sport 3 HD (1080i),http://92.83.151.161:8808/play/a048/index.m3u8
 Digi Sport 4 (1080i),http://92.83.151.161:8808/play/a04d/index.m3u8
 DraftKings Network (1080p),https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
@@ -8658,7 +8681,6 @@ TR Sport (480p),https://livetr.teleromagna.it/mia/live/playlist.m3u8
 Trace Sport Stars (1080p),https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 TRT Spor (720p),https://corestream.siteyaptim.live/trt-spor/index.m3u8
 TRT Spor Yildiz (1440p),https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-TSN4 (720p),http://109.104.153.220/TSN-4/index.m3u8
 TSN The Ocho (1080p),https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
 Turf Movil (720p),https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 Turkmenistan Sport (406p) [Not 24/7],https://alpha.tv.online.tm/hls/ch004.m3u8
@@ -9903,6 +9925,7 @@ Cooking,#genre#
 America's Test Kitchen (720p),https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8
 Asian Food Network Vietnam (1080p),https://freem3u.xyz/api/live/play.m3u8?vid=215
 BBC Food (1080p),https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
+beIN Gourmet (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
 bon appetit (1080p),https://bonappetit-samsung.amagi.tv/playlist.m3u8
 Canal+ Kuchnia (576i),http://92.114.85.87:8019/play/a009/index.m3u8
 Chef Champion (720p) [Not 24/7],https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
@@ -10122,6 +10145,7 @@ BEATTV (1080p),https://tv.beatfm.nl/live.m3u8
 Celeb TV UK (1080p),https://tv.phil.rocks/live/stream.m3u8
 Gex TV (1080p),https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8
 GO TV (720p),https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8
+LibelulaChile TV (720p),https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 Mas Network Television (720p),https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 Radio Carnaval TV (720p) [Not 24/7],https://eu1.servers10.com:8081/8116/index.m3u8
 Smash Radio TT (720p),https://nginx.smashradiott.com/hls/program/master.m3u8
@@ -10176,6 +10200,7 @@ Cartoon Network CEE Ukraine (576p),http://45.132.87.69:8080/cartoon_network/inde
 Cartoon Network Latin America Brazil,https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 Cartoon Network Latin America North Atlantic (1080p),http://45.173.12.70:8000/play/a0fj
 Cartoon Network Latin America South Atlantic (1080p),http://158.172.217.18:8000/play/a03a/index.m3u8
+Cartoon Network MENA (720p),http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 Cartoon Network Western Europe Portugal (1080p),https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
 Cartoonito HD (720p),https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 Cartoonito Latin America (1080p),http://45.173.12.70:8000/play/a0hh
@@ -10195,6 +10220,7 @@ Extrema Kids TV (1080p) [Not 24/7],https://627bb251f23c7.streamlock.net:444/Extr
 Golden Eagle Cartoon (576p),http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 Hasbro Legends (1080p),https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
 JapanimTV (1080p),https://foxkidstv.be:3369/stream/play.m3u8
+JeemTV (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
 Jiangxi Children's Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8
 KidOO (1080p),http://15.204.246.24:8080/KidooHD/index.m3u8
 MeTV Toons,https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
