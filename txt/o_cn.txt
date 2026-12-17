@@ -77,7 +77,7 @@ Dragon TV International,https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fd
 Fujian Comprehensive Channel,http://120.39.52.202:5140/福建综合
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 Guizhou TV (576p),http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU
-Hebei TV (2160p),https://event.pull.hebtv.com/live/live101.m3u8
+Hebei TV (540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 Heilongjiang TV (1080p),http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
 Hezheng TV,http://117.156.28.119/270000001111/1110000149/index.m3u8
 Hunan Economy Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
