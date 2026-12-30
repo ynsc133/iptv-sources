@@ -9,6 +9,7 @@ Bingtuan Satellite TV (540p) [Not 24/7],http://112.25.48.68/live/program/live/bt
 Bread TV (720p),https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 CCTV-8K HD (1080p),http://192.151.150.154/live/cctv8k.m3u8
 CCTV-Culture of Quality SD (1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+Chaozhou Comprehensive Channel,http://27.41.251.17:1080/hls/503/index.m3u8
 CHC Home Theater (1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 Documentary Humanities Channel (1080p),http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 Dunhuang TV (1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
@@ -193,6 +194,10 @@ Chuzhou Science & Education Channel (400p),http://live.cztv.cc:85/live/sjpd.m3u8
 Shop,#genre#
 Fengshang Shopping Channel (1080p),http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
 
+Travel,#genre#
+Global Travel Channel,http://120.76.248.139/live/bfgd/4200000147.m3u8
+Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+
 Animation;Kids,#genre#
 Golden Eagle Cartoon (576p),http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 Jiangxi Children's Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8
@@ -215,6 +220,3 @@ Shandong TV Agricultural Science Channel (406p),http://livealone302.iqilu.com/iq
 
 Family,#genre#
 Sichuan TV Women and Children Channel (720p) [Not 24/7],http://scgctvshow.sctv.com/hdlive/sctv7/index.m3u8
-
-Travel,#genre#
-Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
